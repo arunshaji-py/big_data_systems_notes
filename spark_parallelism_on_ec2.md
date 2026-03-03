@@ -11,7 +11,7 @@ In Apache Spark, performance improvements come from:
 
 This is true parallel computation — not async task switching.
 
-⸻
+
 
 2. Running Spark on Amazon EC2
 
@@ -23,7 +23,7 @@ Amazon EC2 provides virtual machines (instances) with:
 
 When running Spark on EC2, you build a distributed cluster using multiple instances.
 
-⸻
+
 
 3. Spark Cluster Architecture
 
@@ -39,7 +39,7 @@ Worker Nodes
 
 Each EC2 instance acts as a separate machine in the cluster.
 
-⸻
+
 
 4. Data Partitioning
 
@@ -53,7 +53,7 @@ Each partition can be processed independently.
 
 This enables distributed parallel execution across cores and nodes.
 
-⸻
+
 
 5. Executors and CPU Usage
 
@@ -102,7 +102,7 @@ This phase may become:
 
 Efficient distributed systems must handle both.
 
-⸻
+
 
 8. Horizontal Scaling with EC2
 
@@ -114,7 +114,7 @@ More instances → More executors → More cores → More parallel tasks
 
 This is horizontal scaling.
 
-⸻
+
 
 9. Async vs Parallelism (Big Data Context)
 
@@ -129,7 +129,7 @@ Spark:
 Async improves responsiveness.
 Parallelism improves large-scale data processing speed.
 
-⸻
+
 
 10. Engineering Principle
 
@@ -142,7 +142,7 @@ Always identify the bottleneck:
 
 Architecture must match what the system is bound by.
 
-⸻
+
 
 Summary
 
